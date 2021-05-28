@@ -14,6 +14,12 @@ Rubirai 是 [mirai-api-http][mirai-api-http] 插件的 Ruby 类库。它实现�
 
 由于语法规定，Ruby 注释中不允许使用非 ASCII 字符，所以文档只有英语，中文文档就看 Wiki 啦。
 
+## 快速入门
+
+详情请见[快速入门](./快速入门)。
+
+也可以看一些[例子][examples]。
+
 ## API 接口
 
 API 接口名称有的和 mirai-api-http 的接口名称略微不同，并且遵循 Ruby 格式规范 [rubocop][rubocop]，所有方法、字段名使用蛇形命名法。调用的时候要好好用到代码提示哦。
@@ -22,3 +28,5 @@ API 接口名称有的和 mirai-api-http 的接口名称略微不同，并且遵
 [mirai-api-http]: https://github.com/project-mirai/mirai-api-http
 [rubocop]: https://github.com/rubocop/rubocop
 [doc]: https://rebuild.moe/rubirai
+[examples]: https://github.com/Shimogawa/rubirai/tree/dev/examples
+
