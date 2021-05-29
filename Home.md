@@ -8,6 +8,50 @@
 
 Rubirai 是 [mirai-api-http][mirai-api-http] 插件的 Ruby 类库。它实现了这个插件的大多数接口，并且提供了事件、消息类型。Rubirai 还提供了可阻塞的事件监听机制（通过每一段时间调用获取消息的接口）。
 
+## 引用包
+
+`rubirai` 已经发布至 [`RubyGems`][rubirai-rubygems] 与 [`Github Packages`][rubirai-github-pkg]。
+
+### 使用 Gemfile
+
+注意把下面的 `[version]` 替换成你想要的版本。当然，你可以使用（并且我推荐你使用）`bundler` 安装 gems。
+
+#### RubyGems
+
+```ruby
+gem 'rubirai', '~> [version]'
+```
+
+#### Github Packages
+
+```ruby
+source "https://rubygems.pkg.github.com/shimogawa" do
+  gem "rubirai", "~> [version]"
+end
+```
+
+### 使用 `gem` 命令行
+
+#### RubyGems
+
+```bash
+gem install rubirai --version "[version]"
+```
+
+#### Github Packages
+
+```bash
+gem install rubirai --version "[version]" --source "https://rubygems.pkg.github.com/shimogawa"
+```
+
+### 引用源代码
+
+Bundler 提供了引用源代码的方式引用 gem 包。你可以在 `Gemfile` 中加入这行：
+
+```ruby
+gem 'rubirai', :git => 'git://github.com/Shimogawa/rubirai.git'
+```
+
 ## 文档
 
 [Ruby Doc][doc]
@@ -29,4 +73,5 @@ API 接口名称有的和 mirai-api-http 的接口名称略微不同，并且遵
 [rubocop]: https://github.com/rubocop/rubocop
 [doc]: https://rebuild.moe/rubirai
 [examples]: https://github.com/Shimogawa/rubirai/tree/dev/examples
-
+[rubirai-rubygems]: https://rubygems.org/gems/rubirai
+[rubirai-github-pkg]: https://github.com/Shimogawa/rubirai/packages/816507
