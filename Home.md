@@ -56,6 +56,8 @@ gem 'rubirai', :git => 'git://github.com/Shimogawa/rubirai.git'
 
 [Ruby Doc][doc]
 
+因为 Github Pages 在国内访问经常抽风，所以可以访问 [RubyDoc][doc-alt] 阅读。
+
 由于语法规定，Ruby 注释中不允许使用非 ASCII 字符，所以文档只有英语，中文文档就看 Wiki 啦。
 
 ## 快速入门
@@ -72,6 +74,7 @@ API 接口名称有的和 mirai-api-http 的接口名称略微不同，并且遵
 [mirai-api-http]: https://github.com/project-mirai/mirai-api-http
 [rubocop]: https://github.com/rubocop/rubocop
 [doc]: https://rebuild.moe/rubirai
+[doc-alt]: https://www.rubydoc.info/gems/rubirai
 [examples]: https://github.com/Shimogawa/rubirai/tree/dev/examples
 [rubirai-rubygems]: https://rubygems.org/gems/rubirai
 [rubirai-github-pkg]: https://github.com/Shimogawa/rubirai/packages/816507
