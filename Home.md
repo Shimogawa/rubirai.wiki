@@ -58,7 +58,7 @@ gem 'rubirai', :git => 'git://github.com/Shimogawa/rubirai.git'
 
 因为 Github Pages 在国内访问经常抽风，所以可以访问 [RubyDoc][doc-alt] 阅读。
 
-中文文档还在准备中。
+中文文档看情况会写，但是你可以善用翻译功能。
 
 ## 快速入门
 
