@@ -14,7 +14,9 @@ Rubirai 是 [mirai-api-http][mirai-api-http] 插件的 Ruby 类库。它实现�
 
 ### 使用 Gemfile
 
-注意把下面的 `[version]` 替换成你想要的版本。当然，你可以使用（并且我推荐你使用）`bundler` 安装 gems。
+注意把下面的 `[version]` 替换成你想要的版本。目前最新的版本是 [![Gem Version](https://badge.fury.io/rb/rubirai.svg)](https://rubygems.org/gems/rubirai)
+
+当然，你可以使用（并且我推荐你使用）`bundler` 安装 gems。
 
 #### RubyGems
 
