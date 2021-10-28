@@ -8,6 +8,12 @@
 
 Rubirai 是 [mirai-api-http][mirai-api-http] 插件的 Ruby 类库。它实现了这个插件的大多数接口，并且提供了事件、消息类型。Rubirai 还提供了可阻塞的事件监听机制（通过每一段时间调用获取消息的接口）。
 
+## 安装依赖
+
+先安装 [mirai-api-http] 插件并且配置它的 `setting.yml` 文件。如果你只有一个机器人账户登录在 mirai 上，那你可以开启 `simgleMode`。
+
+注意：你必须开启 Http Adapter。
+
 ## 引用包
 
 `rubirai` 已经发布至 [`RubyGems`][rubirai-rubygems] 与 [`Github Packages`][rubirai-github-pkg]。
